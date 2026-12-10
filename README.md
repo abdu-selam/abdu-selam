@@ -4,40 +4,11 @@
 
 ### Full-Stack Developer · TypeScript · MERN
 
-**I build things for the web, break them, understand why, and build them better.**
-
-[Portfolio](https://abdus-portfolio.netlify.app/)
-
 <p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,express,mongodb,next,tailwind,vite" />
+  <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,mongodb,next,tailwind,linux,git" />
 </p>
 
 </div>
-
----
-
-I'm a full-stack developer focused on building **modern web applications, APIs, and developer tools**.
-
-My home territory is the JavaScript/TypeScript ecosystem, but I'm interested in the layers underneath it too — from how browsers store data to how servers process media and how applications can integrate AI.
-
-I enjoy taking an idea from **"this could be useful"** to something people can actually use.
-
----
-
-## Tech Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite" />
-  <br >
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,js" />
-  <br >
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github" />
-  <img src="https://img.shields.io/badge/FFmpeg-000000?style=flat-square" />
-</p>
-
----
-
-## GitHub Activity
 
 <div align="center">
 
